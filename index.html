@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roll Ready: wheelchair session checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div>
+      <h1 id="app-title">Roll Ready</h1>
+      <p id="app-description">Check conditions before you set off.</p>
+    </div>
+    <button type="button" id="contrast" aria-pressed="false">High contrast: off</button>
+  </header>
+
+  <main id="main">
+    <section class="controls" aria-label="Location and data controls">
+      <label for="location">Location</label>
+      <select id="location" disabled></select>
+      <button type="button" id="refresh">Refresh data</button>
+    </section>
+
+    <div id="loading" class="notice" role="status">
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="loading-text"></span>
+    </div>
+
+    <div id="error" class="notice error" role="alert" hidden>
+      <p><span aria-hidden="true">✖</span> <span id="error-text"></span></p>
+      <button type="button" id="retry">Retry</button>
+    </div>
+
+    <div aria-live="polite" aria-atomic="true">
+      <section id="verdict" class="verdict" aria-labelledby="verdict-label" hidden>
+        <span id="verdict-icon" class="verdict-icon" aria-hidden="true"></span>
+        <div>
+          <h2 id="verdict-label"></h2>
+          <p id="verdict-context"></p>
+        </div>
+      </section>
+      <section id="advice-section" aria-labelledby="advice-heading" hidden>
+        <h2 id="advice-heading">Advice for this session</h2>
+        <ul id="advice"></ul>
+      </section>
+    </div>
+
+    <div id="details" hidden>
+      <section aria-labelledby="readings-heading">
+        <h2 id="readings-heading">Current readings</h2>
+        <ul id="readings" class="readings"></ul>
+      </section>
+      <section aria-labelledby="checklist-heading">
+        <h2 id="checklist-heading">Before you leave</h2>
+        <ul id="checklist" class="checklist"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Data: <a href="https://open-meteo.com/">Open-Meteo</a> (air quality from CAMS). Guidance only, not medical advice.</p>
+  </footer>
+  <noscript><p>This prototype needs JavaScript.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "activity": {
+    "title": "Roll Ready",
+    "profile": "Outdoor wheelchair rolling session",
+    "description": "Check wind, temperature and air quality before you set off."
+  },
+  "defaultLocation": { "name": "Bournemouth", "latitude": 50.72, "longitude": -1.88 },
+  "otherLocations": [
+    { "name": "London", "latitude": 51.51, "longitude": -0.13 },
+    { "name": "Manchester", "latitude": 53.48, "longitude": -2.24 }
+  ],
+  "thresholds": {
+    "maxWindSpeedKmh": 25,
+    "minTempC": 5,
+    "maxTempC": 27,
+    "maxPm25": 15
+  },
+  "cautionMargin": { "windKmh": 5, "tempC": 2, "pm25": 3 },
+  "statusLabels": {
+    "good": { "icon": "✔", "label": "Good to roll", "short": "Within limit" },
+    "caution": { "icon": "▲", "label": "Roll with care", "short": "Close to limit" },
+    "stop": { "icon": "✖", "label": "Postpone your session", "short": "Outside limit" }
+  },
+  "recommendations": {
+    "allGood": "Conditions are within your limits. Enjoy your session.",
+    "windHigh": "Wind is {value} km/h, above your {limit} km/h limit. Stay indoors or wait until it drops.",
+    "windNear": "Wind is {value} km/h. Choose a sheltered route and take care on ramps and cambers.",
+    "tempLow": "It is {value} °C, below your {limit} °C minimum. Postpone, as cold can reduce grip and circulation.",
+    "tempNearLow": "It is {value} °C. Wear layers and gloves, and cover your legs.",
+    "tempHigh": "It is {value} °C, above your {limit} °C maximum. Postpone or go at a cooler time of day.",
+    "tempNearHigh": "It is {value} °C. Take water, seek shade and check seat and push-rim temperatures.",
+    "pmHigh": "PM2.5 is {value} µg/m³, above your {limit} µg/m³ limit. Avoid exertion outdoors today.",
+    "pmNear": "PM2.5 is {value} µg/m³. Keep away from busy roads and pace yourself."
+  },
+  "checklist": [
+    "Check tyre pressure and brakes (or battery charge for a power chair).",
+    "Pack your phone, water and any medication you need.",
+    "Plan a route with dropped kerbs, step-free access and a place to rest.",
+    "Tell someone your route and expected return time."
+  ]
+}
